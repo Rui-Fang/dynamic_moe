@@ -1,0 +1,9 @@
+[tool.pylint]
+ignore = ["venv", "build", "migrations","references"]
+
+max-line-length = 100
+disable = ["missing-docstring", "invalid-name"]
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I", "N", "UP"]
